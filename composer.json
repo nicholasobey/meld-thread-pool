@@ -1,0 +1,21 @@
+{
+    "name": "meld/thread-pool",
+    "type": "library",
+    "description": "A configurable PHP thread pool powered by ext-parallel.",
+    "keywords": [
+        "concurrency",
+        "parallel",
+        "thread",
+        "thread-pool"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "ext-parallel": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Meld\\Component\\ThreadPool\\": "src/"
+        }
+    }
+}
